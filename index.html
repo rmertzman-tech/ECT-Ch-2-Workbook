@@ -2,7 +2,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Chapter 2 Workbook v2.0 — The Lens You Look Through</title>
+<title>Chapter 2 Workbook v2.1 — The Lens You Look Through</title>
 <meta content="Accessible Chapter 2 workbook rebuilt on the finalized chapter text: Schelling's Checkerboard, Boisjoly, the suppression gap, the Authorial Position, and the process trail." name="description"/>
 <style>
     :root {
@@ -41,6 +41,12 @@
     .practice-list strong { color:var(--ink); }
     .notice { background:var(--surface-soft); border:1px solid var(--line); border-left:6px solid var(--accent); border-radius:var(--radius-md); padding:1rem; }
     .notice h2, .notice h3 { margin-bottom:0.35rem; }
+    .guidance-note { background:#eef4fb; border:1px solid #c3d8ec; border-left:6px solid var(--focus); border-radius:var(--radius-md); padding:1.1rem 1.2rem; margin:1.2rem 0; }
+    .guidance-note h2, .guidance-note h3 { margin-bottom:0.5rem; }
+    .guidance-note p { margin:0 0 0.65rem; color:var(--ink); }
+    .guidance-note p:last-child { margin-bottom:0; }
+    .response-hint { margin:0.55rem 0 0; padding:0.65rem 0.85rem; background:#fbf7ee; border:1px solid #e3d6bd; border-left:4px solid var(--accent); border-radius:var(--radius-sm); font-size:0.93rem; color:#4a3527; }
+    .response-hint strong { color:var(--accent-strong); }
     .progress-card { position:sticky; top:0.75rem; align-self:start; }
     .progress-number { font-weight:800; color:var(--accent-strong); font-size:1.05rem; }
     progress { width:100%; height:1rem; margin-top:0.5rem; accent-color:var(--accent); }
@@ -86,7 +92,7 @@
 <a class="skip-link" href="#main-content">Skip to workbook questions</a>
 <header class="site-header" role="banner">
 <div class="wrap hero">
-<div class="eyebrow">Chapter 2 Workbook · The Lens You Look Through · v2.0</div>
+<div class="eyebrow">Chapter 2 Workbook · The Lens You Look Through · v2.1</div>
 <h1>The Lens You Look Through</h1>
 <p class="subtitle">Schelling's Checkerboard, Boisjoly, the suppression gap, and the Authorial Position — with a genuine process trail.</p>
 <div class="hero-card" aria-labelledby="welcome-heading">
@@ -129,6 +135,12 @@
 <h2 id="privacy-heading">Privacy and Choice</h2>
 <p>Use a rule from your own life if you're comfortable — a workplace, a family, a team. Or keep it entirely at the level of Thiokol's rules, without ever naming your own institution. Both are real uses of this chapter's tools.</p>
 </div>
+<div class="guidance-note" aria-labelledby="guidance-heading">
+<h2 id="guidance-heading">Before You Start Typing</h2>
+<p>The boxes below are graded responses, not a warm-up. A thin answer restates the obvious. A full answer names something specific and traceable, not a general truth that could apply to almost anything.</p>
+<p>For example: asked why a houseplant died, a thin answer says "it didn't get what it needed." A full answer says "it sat in direct sun for six hours a day in a pot with no drainage, so the roots cooked and then rotted." Both are about the same length. Only one of them could actually be checked against what happened.</p>
+<p>Each prompt below has a short note under it naming the specific shortcut a rushed answer tends to take on that exact question. Read it before you write, not after you get your grade back.</p>
+</div>
 <form id="workbookForm" novalidate>
 <section class="step" id="section-schelling" aria-labelledby="schelling-heading">
 <h2 id="schelling-heading"><span class="section-number">1</span> Schelling's Checkerboard</h2>
@@ -140,7 +152,8 @@
 <div class="field-group">
 <label for="schelling_read">Prompt 1.1 — In your own words</label>
 <p class="help" id="schelling_read_help">Restate, in a sentence or two, why no single coin's preference explains the segregated result.</p>
-<textarea id="schelling_read" name="schelling_read" data-required="true" aria-describedby="schelling_read_help schelling_read_error"></textarea>
+<p class="response-hint" id="schelling_read_hint"><strong>Watch for:</strong> a thin answer just restates the rule you were already given — "each coin wants a third of its neighbors to match." The actual question is why an outcome no coin chose still shows up everywhere. Name the gap between what any one coin wanted and what all of them together produced.</p>
+<textarea id="schelling_read" name="schelling_read" data-required="true" aria-describedby="schelling_read_help schelling_read_hint schelling_read_error"></textarea>
 <p class="inline-error" id="schelling_read_error">This still needs a response.</p>
 </div>
 </section>
@@ -155,7 +168,8 @@
 <div class="field-group">
 <label for="boisjoly_rules">Prompt 2.1 — Name the rules</label>
 <p class="help" id="boisjoly_rules_help">List the specific rules above that, together, made the outcome likely — not "bad people," but the actual rules.</p>
-<textarea id="boisjoly_rules" name="boisjoly_rules" data-required="true" aria-describedby="boisjoly_rules_help boisjoly_rules_error"></textarea>
+<p class="response-hint" id="boisjoly_rules_hint"><strong>Watch for:</strong> writing that management "ignored the engineers" or "didn't listen" restates what happened, not the rule that made it happen. Name the actual rule about what kind of warning counted, the rule about who held final say, and the rule about which side had to prove its case — three distinct rules, not one restated event.</p>
+<textarea id="boisjoly_rules" name="boisjoly_rules" data-required="true" aria-describedby="boisjoly_rules_help boisjoly_rules_hint boisjoly_rules_error"></textarea>
 <p class="inline-error" id="boisjoly_rules_error">This still needs a response.</p>
 </div>
 </section>
@@ -168,7 +182,8 @@
 <div class="field-group">
 <label for="own_rule">Prompt 3.1 — Your rule and your first reaction</label>
 <p class="help" id="own_rule_help">Name the rule, and your immediate, un-reasoned-through sense of it.</p>
-<textarea id="own_rule" name="own_rule" data-required="true" aria-describedby="own_rule_help own_rule_error"></textarea>
+<p class="response-hint" id="own_rule_hint"><strong>Watch for:</strong> a vague habit like "people just go along with things" isn't a rule anyone could recognize — name something specific enough that someone else in that place would know exactly what you mean. And if what you write already sounds justified or explained, it's not a first reaction anymore — a real one is short and hasn't defended itself yet.</p>
+<textarea id="own_rule" name="own_rule" data-required="true" aria-describedby="own_rule_help own_rule_hint own_rule_error"></textarea>
 <p class="inline-error" id="own_rule_error">This still needs a response.</p>
 </div>
 </section>
@@ -178,7 +193,8 @@
 <div class="field-group">
 <label for="structural_produce">Prompt 4.1 — What the rule produces</label>
 <p class="help" id="structural_produce_help">Not who's to blame — what pattern does the rule itself generate?</p>
-<textarea id="structural_produce" name="structural_produce" data-required="true" aria-describedby="structural_produce_help structural_produce_error"></textarea>
+<p class="response-hint" id="structural_produce_hint"><strong>Watch for:</strong> if your answer names a person — "my manager causes this" — restart it. That's diagnosing someone, not the rule. A full answer describes what happens reliably to whoever holds that position, regardless of who they are.</p>
+<textarea id="structural_produce" name="structural_produce" data-required="true" aria-describedby="structural_produce_help structural_produce_hint structural_produce_error"></textarea>
 <p class="inline-error" id="structural_produce_error">This still needs a response.</p>
 </div>
 </section>
@@ -188,7 +204,8 @@
 <div class="field-group">
 <label for="gap_rating">Prompt 5.1 — Rate it, 1–10</label>
 <p class="help" id="gap_rating_help">How large is the suppression gap in this rule's environment? Choose a number.</p>
-<select id="gap_rating" name="gap_rating" data-required="true" aria-describedby="gap_rating_help gap_rating_error">
+<p class="response-hint" id="gap_rating_hint"><strong>Watch for:</strong> picking a safe middle number just to move on isn't a rating. You should be able to defend why it isn't one point higher or lower before you write the explanation in the next box.</p>
+<select id="gap_rating" name="gap_rating" data-required="true" aria-describedby="gap_rating_help gap_rating_hint gap_rating_error">
 <option value="">Choose a number</option>
 <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
 </select>
@@ -197,7 +214,8 @@
 <div class="field-group">
 <label for="gap_explain">Prompt 5.2 — Explain the number</label>
 <p class="help" id="gap_explain_help">One sentence on what produces that number specifically.</p>
-<textarea id="gap_explain" name="gap_explain" data-required="true" aria-describedby="gap_explain_help gap_explain_error"></textarea>
+<p class="response-hint" id="gap_explain_hint"><strong>Watch for:</strong> "because people are afraid to speak up" could describe almost any workplace and doesn't explain this number specifically. Point to something about this particular rule — what would actually have to change about it for the number to move.</p>
+<textarea id="gap_explain" name="gap_explain" data-required="true" aria-describedby="gap_explain_help gap_explain_hint gap_explain_error"></textarea>
 <p class="inline-error" id="gap_explain_error">This still needs a response.</p>
 </div>
 </section>
@@ -207,7 +225,8 @@
 <div class="field-group">
 <label for="authorial_position">Prompt 6.1 — Test your own reaction</label>
 <p class="help" id="authorial_position_help">Where did your reaction come from, and does it hold up once you actually look at it?</p>
-<textarea id="authorial_position" name="authorial_position" data-required="true" aria-describedby="authorial_position_help authorial_position_error"></textarea>
+<p class="response-hint" id="authorial_position_hint"><strong>Watch for:</strong> saying your reaction is just "common sense" or "obviously right" ends the inquiry before it starts — that's the untested voice defending itself, not you examining it. Name an actual source for the reaction and say honestly whether it survives being looked at, not just that it does.</p>
+<textarea id="authorial_position" name="authorial_position" data-required="true" aria-describedby="authorial_position_help authorial_position_hint authorial_position_error"></textarea>
 <p class="inline-error" id="authorial_position_error">This still needs a response.</p>
 </div>
 </section>
@@ -220,7 +239,8 @@
 <div class="field-group">
 <label for="final_answer">Prompt 7.1 — Your final answer</label>
 <p class="help" id="final_answer_help">Your tested conclusion, and one honest next move.</p>
-<textarea id="final_answer" name="final_answer" data-required="true" aria-describedby="final_answer_help final_answer_error"></textarea>
+<p class="response-hint" id="final_answer_hint"><strong>Watch for:</strong> restating your Section 3 reaction more confidently isn't a final answer. Say specifically whether the structural view changed anything, and name a next move you could actually take and undo if it went wrong — not a vague gesture like "bring it up with someone."</p>
+<textarea id="final_answer" name="final_answer" data-required="true" aria-describedby="final_answer_help final_answer_hint final_answer_error"></textarea>
 <p class="inline-error" id="final_answer_error">This still needs a response.</p>
 </div>
 </section>
@@ -230,7 +250,8 @@
 <div class="field-group">
 <label for="revision_check">Prompt 8.1 — What actually changed?</label>
 <p class="help" id="revision_check_help">Compare Section 3's first reaction to Section 7's final answer. Name one specific, concrete change. If nothing changed, say so honestly and explain why your first reaction already held up.</p>
-<textarea id="revision_check" name="revision_check" data-required="true" aria-describedby="revision_check_help revision_check_error"></textarea>
+<p class="response-hint" id="revision_check_hint"><strong>Watch for:</strong> "nothing changed," on its own, isn't a complete answer — even when it's true. The assignment allows that outcome, but only if you explain specifically why your first reaction survived being tested, not just assert that it did.</p>
+<textarea id="revision_check" name="revision_check" data-required="true" aria-describedby="revision_check_help revision_check_hint revision_check_error"></textarea>
 <p class="inline-error" id="revision_check_error">This still needs a response.</p>
 </div>
 <div class="checkbox-row">
@@ -270,7 +291,7 @@
 </section>
 </form>
 </main>
-<footer class="site-footer" role="contentinfo"><div class="wrap"><p><strong>Chapter 2 Workbook v2.0.</strong> Responses save only in this browser on this device.</p></div></footer>
+<footer class="site-footer" role="contentinfo"><div class="wrap"><p><strong>Chapter 2 Workbook v2.1.</strong> Responses save only in this browser on this device.</p></div></footer>
 <div class="sr-only" id="liveRegion" aria-live="polite" aria-atomic="true"></div>
 <script>
 (function () {
@@ -372,7 +393,7 @@
   };
   const worksheetText = () => {
     return [
-      'Chapter 2 Workbook Worksheet v2.0 — The Lens You Look Through',
+      'Chapter 2 Workbook Worksheet v2.1 — The Lens You Look Through',
       '',
       '1. Schelling\'s Checkerboard — in your own words, why does no single coin\'s preference explain the segregated result?',
       '',
